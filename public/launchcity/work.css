@@ -1,0 +1,29 @@
+#dialog.workDialog{width:min(94%,940px);max-height:92dvh;border-color:#6ed4c985;background:linear-gradient(143deg,#122c42,#091828 68%);scrollbar-gutter:stable}
+#dialog.workDialog .modalBody{gap:12px}
+.wa-box,.wa-form,.wa-box aside,.wa-box label,.wa-grid{display:grid;align-content:start;min-width:0;gap:14px}
+.wa-grid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px}
+.wa-head{padding-bottom:13px;border-bottom:1px solid #445667}
+.wa-head select{padding:6px 8px;font-size:13px;max-width:190px}
+.wa-link{font-weight:700;font-size:14px;color:var(--mint);display:inline-flex;align-items:center;gap:7px;padding:4px 0}
+.wa-form textarea,.wa-box input:not([type=checkbox]),.wa-review textarea,.wa-transfer select{display:block;line-height:1.42;width:100%;font-size:16px;font-weight:400;color:var(--fg);background:#051629;border-color:#41576c}
+.wa-box label{gap:7px;font-size:14px;font-weight:700}
+.wa-chips{display:flex;gap:7px;flex-wrap:wrap}.wa-chip{font-size:14px;line-height:1.2;padding:9px 12px;border:1px solid #4b6277;border-radius:24px;background:#173047}
+.wa-chip:hover,.wa-chip.selected{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.wa-box aside{padding:16px;border-radius:14px;background:#081727bb;gap:10px;border:1px solid #2a455d}
+.wa-fine,.wa-info,.wa-box small,.wa-log small,.wa-check,.wa-flag{font-size:14px;line-height:1.45;color:var(--muted)}
+.wa-flag,.wa-check{padding:10px 12px;border-radius:10px;background:#3e3324;color:var(--gold);margin-bottom:5px}
+.wa-check{background:#113b43;color:#c3fbf1}
+.wa-files{max-height:min(42vh,360px);overflow:auto;scrollbar-gutter:stable}
+.wa-file{padding:11px 0;border-top:1px solid #243f56;display:flex;align-items:flex-start;gap:9px;font-size:15px}
+.wa-file input{margin:2px 0;width:17px;height:17px;accent-color:var(--mint);flex:none;cursor:pointer}.wa-file summary{font-weight:700}
+.wa-info p,.wa-log p,.wa-file p{font-size:14px;font-weight:400;white-space:pre-wrap;line-height:1.5;margin-top:9px;color:#cbdce8}
+.wa-file details{align-self:center;min-width:0}.wa-log{border-top:1px solid #32536c;padding:12px 0}.wa-transfer{display:flex;gap:9px;align-items:center}.wa-transfer select{flex:1}
+.workBadge.engineBadge{background:#12393e;color:#adffeb;border-color:#72f8d299;min-width:max-content}.workBadge.connected i{width:6px;height:6px;background:var(--mint);border-radius:50%}
+.hud .hudRight .workBadge span{display:inline}.wa-box .btn{font-size:15px;white-space:nowrap}
+@media(max-width:740px){.wa-grid{grid-template-columns:minmax(0,1fr);gap:14px}.wa-box,.wa-form{gap:12px}.wa-files{max-height:190px}.wa-chip{font-size:13px;padding:8px 10px}.wa-head{gap:6px}.wa-box .btn{padding:10px}.wa-transfer select{padding:10px 6px;font-size:14px}#dialog.workDialog .modalBody{padding:16px}.wa-head .row{max-width:100%;flex-wrap:wrap}.wa-head select{max-width:165px}.wa-form textarea{max-height:165px}.wa-head .wa-link{font-size:13px}}
+@media(max-width:460px){.hud .hudRight .workBadge{padding:0 9px;gap:5px}.hudRight .workBadge svg,.hudRight .workBadge i{display:none}.game .hud{gap:4px}.game .hud .clock{gap:4px;padding:8px}.game .hud .clock b{font-size:13px}.game .hud .hudRight{gap:5px}.game .hud .mission svg{width:27px}.game .hud .clock svg{display:none}}
+@media(max-width:345px){.game .hud .round,.game .hud .coachBtn{height:34px;min-height:34px;width:34px}.hud .hudRight .workBadge{min-height:34px}.wa-transfer{flex-wrap:wrap}.wa-transfer select{flex:1 1 100%}}
+
+.senseEntry{display:flex;gap:12px;align-items:center;color:#fff;background:linear-gradient(100deg,#461e43ef,#322141da);border:1px solid #fe9eb88a;border-radius:14px;margin-top:13px;width:min(100%,510px);padding:12px 15px;text-align:left}
+.senseEntry:hover{border-color:#ffc7dc}.senseEntry svg{color:#ffadc2}.senseEntry span{display:grid;gap:2px;flex:1}.senseEntry b{font:700 16px var(--head)}.senseEntry small{color:#ffe1e8;font-size:14px}
+@media(max-height:760px){.senseEntry{padding:8px 11px;margin-top:8px}.senseEntry small{font-size:13px}}

@@ -1,0 +1,72 @@
+.rw-scene{
+  width:min(760px,calc(100vw - 24px));max-width:none;max-height:91vh;max-height:92dvh;
+  overflow:auto;overscroll-behavior:contain;margin:auto;padding:0;color:var(--fg);
+  background:#0b1a2c;border:1px solid #ffffff52;border-radius:20px;box-shadow:0 18px 100px #03071aa8;
+  --rw-pad:clamp(16px,3.4vw,26px);overflow-wrap:anywhere
+}
+.rw-scene::backdrop{background:#030919ac;backdrop-filter:blur(9px)}
+.rw-top{position:relative;padding:30px calc(var(--rw-pad) + 42px) 18px var(--rw-pad);background:linear-gradient(90deg,#06122ce6,#07122c20),linear-gradient(0deg,#0b1a2c,transparent 100%),var(--lc-mirage) 50% 33% /cover}
+.rw-top .eyebrow,.rw-note,.rw-preview,.rw-scene footer,.rw-choice,.rw-body dl>div{display:flex;gap:10px;align-items:center}
+.rw-top .eyebrow{color:var(--gold);letter-spacing:.05em}
+.rw-top h2{font:italic 700 clamp(30px,5.2vw,43px)/1 var(--display);margin-top:9px;text-transform:uppercase;outline:none}
+.rw-close{position:absolute;top:14px;right:14px;background:#091427d9}
+.rw-body{padding:0 var(--rw-pad) 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:13px;font-size:15px}
+.rw-stats,.rw-options,.rw-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rw-stats{padding:10px 0 12px;border-block:1px solid var(--line);text-align:center;gap:0}
+.rw-stats div+div{border-left:1px solid var(--line)}
+.rw-stats b{font:700 24px/1.2 var(--head)}
+.rw-scene small{display:block;color:#b6cbdb;font-size:13.5px;font-weight:400}
+.rw-scene details{color:#c0d2df}
+.rw-scene summary{cursor:pointer;width:fit-content;font-weight:700;font-size:14px}
+.rw-scene summary:hover{color:var(--mint)}
+.rw-scene details p{margin-top:6px;font-size:14px}
+.rw-input{display:grid;gap:6px}
+.rw-label,.rw-input label{font:700 16px/1.3 var(--head)}
+.rw-input textarea{width:100%;font-size:16px;min-height:110px}
+.rw-options+.rw-label{margin-top:8px}
+.rw-choice{background:#152e48;padding:11px 8px;border-radius:11px;justify-content:center;border:1px solid transparent;min-height:46px;font-weight:700;line-height:1.25}
+.rw-choice span{text-align:left}
+.rw-choice:hover{border-color:#a7b9ce}
+.rw-choice[aria-pressed=true]{background:#103b42;border-color:var(--mint);color:var(--mint)}
+.rw-preview{background:#132942;gap:13px;padding:13px;border-radius:13px}
+.rw-preview>div{flex:1}
+.rw-preview small,.rw-reason strong{color:var(--mint);font-weight:700}
+.rw-preview .round{flex:none}
+.rw-scene footer,.rw-body dl>div{justify-content:space-between}
+.rw-note{color:var(--muted);font-size:13.5px;align-items:flex-start;gap:7px}
+.rw-note svg{margin-top:2px}
+.rw-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rw-card{display:flex;flex-direction:column;gap:8px;background:#0f2d37;border-radius:12px;padding:16px;border:1px solid #72f8d248}
+.rw-original{background:#12243a;border-color:var(--line)}
+.rw-original .eyebrow{color:#b3cadb}
+.rw-card h3{font-size:19px}
+.rw-card p,.rw-reason{color:#cfdeeb;line-height:1.44}
+.rw-reason strong{margin-right:4px}
+.rw-body dl{padding-top:8px;margin:auto 0 0;border-top:1px solid #ffffff29;font-size:14px}
+.rw-body dl>div{align-items:flex-start;padding:1px 0}
+.rw-body dt{color:#bbcedc}
+.rw-body dd{font-weight:700;text-align:right;margin:0}
+@media(max-width:620px){
+ .rw-scene{width:calc(100vw - 16px);--rw-pad:14px;border-radius:16px}
+ .rw-top{padding-top:23px}
+ .rw-top .eyebrow{font-size:11px}
+ .rw-close{right:8px;top:10px;width:39px;height:39px}
+ .rw-body{gap:11px}
+ .rw-stats b{font-size:21px}
+ .rw-stats small,.rw-choice small{font-size:12px}
+ .rw-choice{flex-direction:column;gap:5px;font-size:14px;padding:8px 3px}
+ .rw-choice span{text-align:center}
+ .rw-scene footer .btn{padding:10px;font-size:14px;gap:6px}
+ .rw-columns{grid-template-columns:minmax(0,1fr);gap:9px}
+ .rw-card{padding:13px;gap:5px}
+ .rw-card dl{margin-top:4px}
+ .rw-card h3{font-size:17px}
+ .rw-preview,.rw-reason,.rw-card p{font-size:14px}
+ .rw-preview{gap:8px;padding:11px 9px}
+ .rw-preview .round{width:38px;height:38px}
+}
+@media(max-width:380px){
+ .rw-choice{font-size:12px}
+ .rw-body footer .btn{min-width:0;font-size:13px;padding:8px}
+ .rw-body footer .btn svg{display:none}
+}

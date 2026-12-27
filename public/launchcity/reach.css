@@ -1,0 +1,93 @@
+/* Afterglow · social campaign and audience readout */
+.rc-board,.rc-brief{min-width:0;max-width:100%;overflow-wrap:anywhere;color:var(--fg)}
+.rc-board{
+  container:reach / inline-size;
+  padding:clamp(14px,2vw,23px);
+  background:radial-gradient(ellipse at 95% 0,#17435470,transparent 23rem),#102337;
+  border:1px solid #3d5c72;border-radius:18px;
+}
+.st-box .rc-board,.cp-box .rc-board{margin-block:14px;padding:14px;background-color:#0b2033;border-radius:13px}
+.rc-board>:first-child{margin-top:0}
+.rc-board>:last-child,.rc-board .rc-post>:last-child{margin-bottom:0}
+.rc-top,.rc-brief,.rc-by{display:flex;align-items:center;flex-wrap:wrap;gap:7px 10px}
+.rc-top{justify-content:space-between;margin-bottom:14px}
+.rc-top>div{min-width:0;flex:1 1 12rem}
+.rc-top h2,.rc-board>h2{font:700 clamp(1.3rem,4cqi,1.75rem)/1.15 var(--head);letter-spacing:-.025em;margin:0}
+.rc-top>h2{flex-basis:100%}
+.rc-tag,.rc-pill{display:inline-flex;align-items:center;max-width:100%;gap:7px;font:.77rem/1.4 var(--mono);letter-spacing:.065em;text-transform:uppercase}
+.rc-tag{color:var(--mint)}
+.rc-tag::before{content:"";width:15px;height:13px;flex:none;background:linear-gradient(currentColor,currentColor) left bottom/3px 45% no-repeat,linear-gradient(currentColor,currentColor) center bottom/3px 72% no-repeat,linear-gradient(currentColor,currentColor) right bottom/3px 100% no-repeat}
+.rc-tag+h2{margin-top:5px}
+.rc-pill{border:1px solid #88704c;padding:4px 9px;border-radius:16px;background:#342f2d;color:var(--gold);letter-spacing:.035em}
+.rc-board .rc-small,.rc-brief .rc-small,.rc-post small,.rc-by small{display:block;color:#bad0df;font-size:.875rem;line-height:1.45;font-weight:400}
+.rc-kpis{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7rem),1fr));align-items:stretch;
+  overflow:hidden;border-radius:12px;background:#34526a;gap:1px;border:1px solid #34526a;margin:14px 0 10px;
+}
+.rc-kpis>div{padding:11px 13px;display:flex;flex-direction:column;justify-content:space-between;gap:4px;min-width:0;background:#091e31}
+.rc-kpis small{color:#c1d6e5;font-size:.835rem;line-height:1.28}
+.rc-kpis strong{display:block;font:700 clamp(1.12rem,3.75cqi,1.52rem)/1.2 var(--head);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.rc-kpis>div:first-child strong{color:var(--mint)}
+.rc-kpis>div:last-child strong{color:var(--gold)}
+.rc-chart{
+  height:68px;margin:12px 0 7px;display:flex;gap:clamp(3px,1.25cqi,9px);align-items:flex-end;
+  padding:0 4px;border-bottom:1px solid #668599;
+  background:repeating-linear-gradient(to top,transparent 0,transparent 16px,#b4daee21 16px,#b4daee21 17px);
+}
+.rc-chart i{display:block;flex:1 1 0;min-width:0;max-height:100%;border-radius:4px 4px 0 0;background:linear-gradient(to bottom,var(--mint),#328f98)}
+.rc-chart i:last-child{background:linear-gradient(to bottom,var(--gold),#dc835f)}
+.rc-post{background:#0b1b2c;padding:14px 16px;margin:14px 0;border:1px solid #38556d;border-left:3px solid #f59c83;border-radius:4px 13px 13px 4px;line-height:1.5}
+.rc-board .rc-post p{color:#f2f7fb;line-height:1.46;margin:8px 0}
+.rc-by{margin-bottom:9px;line-height:1.25}
+.rc-by .face{box-shadow:0 0 0 2px #476476}
+.rc-by strong{font:700 1rem/1.25 var(--head)}
+.rc-by>div{flex:1 1 7rem;min-width:0}
+.rc-by>small{margin-left:auto}
+.rc-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12.2rem),1fr));gap:9px;margin:11px 0 16px}
+button.rc-choice{
+  position:relative;display:block;text-align:left;min-width:0;min-height:46px;align-content:start;
+  padding:12px 13px 12px 38px;overflow-wrap:anywhere;line-height:1.35;
+  background:#19364d;border:1px solid #52718b;border-radius:12px;color:#f6fbff;
+}
+button.rc-choice b{display:block;font:700 1rem/1.26 var(--head)}
+button.rc-choice small{display:block;font:.875rem/1.42 'IBM Plex Sans',sans-serif;margin-top:5px;color:#c6d9e7}
+button.rc-choice::before{content:"";position:absolute;left:12px;top:14px;width:14px;height:14px;border:1.5px solid #abc7da;border-radius:50%}
+button.rc-choice:is(.is-on,[aria-pressed=true]){border-color:var(--mint);background:#11403f;box-shadow:inset 0 0 0 1px var(--mint)}
+button.rc-choice:is(.is-on,[aria-pressed=true])::before{background:var(--mint);border-color:var(--mint)}
+button.rc-choice:is(.is-on,[aria-pressed=true])::after{content:"";position:absolute;left:18px;top:17px;width:4px;height:8px;transform:rotate(45deg);border-right:2px solid #072632;border-bottom:2px solid #072632}
+button.rc-choice:is(.is-on,[aria-pressed=true]) b{color:var(--mint)}
+button.rc-choice:is(.is-on,[aria-pressed=true]) small{color:#dcf2eb}
+button.rc-choice:disabled{opacity:.72}
+.rc-brief{background:linear-gradient(100deg,#153c45,#152d42);border:1px solid #406373;border-radius:12px;justify-content:space-between;padding:11px 14px;margin:12px 0;line-height:1.42}
+.rc-brief>div,.rc-brief>p{flex:1 1 13rem;min-width:0;margin:0}
+.rc-brief .cp-btn{min-height:44px;max-width:100%;padding:9px 13px;white-space:normal}
+.rc-board button:focus-visible,.rc-brief button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(hover:hover){
+  button.rc-choice:not(:disabled):not(.is-on):not([aria-pressed=true]):hover{background:#244963;border-color:var(--mint)}
+}
+@container reach (max-width:37.8rem){
+  .rc-picks:has(>:nth-child(3):last-child){grid-template-columns:minmax(0,1fr)}
+}
+@container reach (max-width:29rem){
+  .rc-kpis:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rc-kpis>div{padding:10px}
+  .rc-post{padding:11px 12px}
+}
+@container reach (min-width:21rem) and (max-width:29rem){
+  .rc-kpis:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@container reach (max-width:21rem){
+  .rc-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rc-kpis>div:nth-child(odd):last-child{grid-column:1/-1}
+  .rc-by>small{flex-basis:100%}
+  .rc-top{align-items:flex-start}
+}
+@media(max-width:450px){
+  .rc-brief .cp-btn{flex:1 1 100%}
+  .st-box .rc-board,.cp-box .rc-board{margin-inline:-6px;padding:11px;max-width:none}
+}
+@media(forced-colors:active){
+  button.rc-choice:is(.is-on,[aria-pressed=true]){border:3px double Highlight}
+  button.rc-choice:is(.is-on,[aria-pressed=true])::after{border-color:Highlight}
+  .rc-chart i{background:CanvasText}
+}

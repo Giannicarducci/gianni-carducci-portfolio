@@ -1,0 +1,31 @@
+.pm-start,.pm-view,.pm-bridge,.pm-carry{border:1px solid #405875;border-radius:15px;padding:15px;background:#142c44;overflow-wrap:anywhere}
+.pm-carry{margin-top:12px;color:#fff;text-shadow:none;padding:10px 15px;max-width:100%}
+.pm-start small,.pm-label,.pm-carry summary,.pm-view summary,.pm-bridge summary{color:var(--mint);font-weight:650;cursor:pointer}
+.pm-start small,.pm-label{cursor:default}
+.pm-start .row{margin:10px 0}
+.pm-start p,.pm-intro,.pm-carry p{font-size:15px;line-height:1.43;color:#d9e7f6}
+.pm-ask,.pm-person,.pm-link{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 14px;background:var(--mint);color:#082030;border:1px solid transparent;border-radius:30px;font:650 15px/1.3 var(--head);min-height:41px;cursor:pointer}
+.pm-alt,.pm-person{background:#1b334b;color:#f4f8ff;border-color:#54728c}
+.pm-ask:hover,.pm-link:hover,.pm-person:hover{background:#f5fffa;color:#072032}
+.pm-link{background:transparent;font-size:14px;color:var(--mint);border-color:#65e4c256;min-height:33px;padding:5px 11px}
+.pm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pm-person{border-radius:12px;min-width:0;overflow-wrap:anywhere;justify-content:flex-start;text-align:left;padding:9px;gap:10px}
+.pm-person small,.pm-view small{display:block;font:400 14px/1.4 'IBM Plex Sans',sans-serif;opacity:.85}
+.pm-view header,.pm-bridge header{display:flex;align-items:center;gap:10px}
+.pm-view header>div{flex:1}
+.pm-view p,.pm-bridge p,.pm-carry p{margin:9px 0 0;line-height:1.48}
+.pm-view summary,.pm-bridge summary{padding:10px 0 4px}
+.pm-view details,.pm-bridge details{margin-top:9px;border-top:1px solid #c8eff229}
+.pm-view details small{margin-top:10px;color:#ffe1ac}
+.pm-bridge{background:#133438;border-color:#487574}
+.fc-caption{flex-wrap:wrap}.cc-profile .pm-link{margin-left:4px}
+@media(max-width:760px){.pm-carry{grid-area:4/1;margin:0;width:100%}.cc-profile .pm-link{font-size:12px;padding:5px 8px}}
+@media(max-width:440px){.game:has(.rq-exit) .hud .coachBtn{display:inline-flex}.pm-person{gap:6px;padding:9px 6px;font-size:14px}.pm-person small{font-size:12px}}
+@media(max-width:365px){.pm-grid{grid-template-columns:1fr}}
+.cc-profile{flex-wrap:wrap}
+.cc-profile .pm-link{flex:none}
+.pm-view header .fc-listen,.pm-person .face{flex:none}
+.pm-practice label,.pm-practice small,.pm-practice output{display:block;margin:10px 0;color:#e5f1f8;line-height:1.45}
+.pm-practice textarea{display:block;width:100%;max-width:100%;box-sizing:border-box;margin-top:6px;font:inherit;font-size:16px}
+.pm-practice output:not(:empty){border-left:3px solid var(--mint);padding:6px 10px;background:#0c2529}
+.pm-practice output:empty{margin:0}

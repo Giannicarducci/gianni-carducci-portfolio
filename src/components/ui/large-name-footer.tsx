@@ -56,6 +56,11 @@ function Footer() {
                     Resume
                   </Link>
                 </li>
+                <li>
+                  <a href="/launchcity/" rel="nofollow" className="text-sm text-gray-600 hover:text-black dark:text-gray-400 dark:hover:text-white">
+                    Launch City
+                  </a>
+                </li>
               </ul>
             </div>
             <div>

@@ -1,0 +1,34 @@
+.engineBadge,.coachBtn,.menuMinor,.pendingReply,.subMenu{display:inline-flex;align-items:center;gap:8px}
+.engineBadge,.coachBtn{justify-content:center;min-height:43px;padding:0 15px;border-radius:30px;background:#0a182eee;color:#fff;border:1px solid #ffffff4d;font:700 14px var(--head);white-space:nowrap}
+.engineBadge svg{color:var(--mint)}.engineBadge.connected{border-color:#72f8d278;color:var(--mint)}.engineBadge:hover,.coachBtn:hover{background:#203858}
+.coachBtn{padding:5px 13px 5px 6px}.f-mentor{background-position:100% 100%}
+.subMenu{width:94%;margin:20px 0 0 2%;justify-content:space-between;white-space:nowrap;font:700 clamp(13px,1vw,18px) var(--head);color:#fff9ed;text-shadow:0 1px 6px #020e23}
+.menuMinor{font-weight:700;min-height:34px;text-shadow:inherit}.menuMinor:hover{color:var(--mint)}.subMenu>span{color:#fff4d6}
+#waiting{padding:0;max-width:min(430px,91vw);border:1px solid #69889d;background:#0c1c2f;color:var(--fg);border-radius:18px}#waiting::backdrop{background:#06101cdd;backdrop-filter:blur(9px)}#waiting progress{width:100%;accent-color:var(--mint)}
+#dialog,#waiting,.afterCoach{overflow-wrap:anywhere}#dialog summary{cursor:pointer}#dialog .quote{font-size:20px}#dialog code{background:#091424;padding:1px 5px;border-radius:6px}
+.aiInfo,.coachCase,.coachTurn{padding:13px;background:#18324a;border-radius:10px;border-left:3px solid var(--mint);overflow-wrap:anywhere}
+.coachCase,.coachTurn,.afterCoach{display:grid;gap:8px}.coachCase button{justify-self:start;text-align:left}.coachCase small,.coachTurn small{color:var(--muted)}
+.aiDetails>summary{font-weight:700;padding:6px 0}.aiDetails>div{margin-top:10px}
+.teamDialog{width:min(92%,650px)!important}.person{border-top:1px solid var(--line)}.person summary{display:flex;align-items:center;gap:12px;padding:12px 0}
+.person summary span:nth-child(2){flex:1;display:grid}.person small{color:var(--muted)}.person b{font-size:14px}.skeptical{color:var(--coral)}.confident{color:var(--mint)}
+.afterCoach{margin-top:23px;gap:16px;padding:19px;border:1px solid #3c586b;border-radius:15px;background:linear-gradient(130deg,#13263a,#203752)}
+.pendingReply{margin-top:12px;color:var(--gold);font-weight:700;background:#061325c7;padding:8px;border-radius:9px;font-size:14px}
+.huddle,.huddleForm{padding:15px;display:grid;gap:13px;background:#13263a;border:1px solid #3a536b;border-radius:13px}.huddle .row{align-items:flex-start}.huddle b{color:var(--mint);font:700 15px var(--head)}.huddle p{margin-top:3px}
+.meetPick{display:grid;grid-template-columns:1fr 1fr;gap:10px}.meetPick label,.meetPick select{min-width:0;width:100%;font-size:14px;gap:6px}
+.meetPick select{padding:9px 4px}.huddleForm label{font-weight:700}.huddleForm textarea{font-weight:400}
+.game .task .btn{font-size:15px;padding:11px 13px}
+@media(min-width:761px){.task{width:min(53%,630px)}.hubStage{align-items:flex-end}.hudRight .round{width:42px;height:42px}.hudRight{gap:7px}.menuActions{margin-top:clamp(20px,4.6vh,46px)}}
+@media(max-width:1250px){.hudRight .noteCount{display:none}.hudRight .engineBadge{padding:0 12px}}
+@media(min-width:761px) and (max-width:1000px){.hudRight .coachBtn span:not(.face){display:none}.coachBtn{padding:6px}.hudRight .engineBadge span{display:none}.hud .until{display:none}.game .task .btn{padding:10px;font-size:14px}.task h1{font-size:54px}.hubStage{overflow:auto;align-items:safe flex-end;gap:2vw}}
+@media(max-width:760px){.hudRight .coachBtn>span:not(.face),.hudRight .engineBadge span{display:none}.engineBadge,.coachBtn{font-size:13px;padding:0 12px}.coachBtn{padding:5px}.hudRight .engineBadge{min-width:40px;padding:0 9px}.hudRight{gap:6px}.atop .row{gap:6px}.atop .round{width:40px;height:40px}.game .task .btn{font-size:14px;padding:9px 10px}.game .task .row{gap:6px}.game .task .row .btn>svg{width:17px}.game .task .btn{gap:7px}.task{margin-top:clamp(8px,calc(100dvh - 830px),155px)}.subMenu{margin:17px 0 0 2%;width:96%;font-size:clamp(11px,3.35vw,15px)}.task p{margin-bottom:14px}}
+@media(max-aspect-ratio:1/1){.cover .menuMain{margin-bottom:calc(12vh + var(--safeB))}.cover .menuActions{margin-top:clamp(15px,3.6vh,38px)}.cover .heroBtn span{font-size:min(5.3vw,3.4vh)}.cover .heroBtn.alt span{font-size:min(5vw,3.1vh)}}
+@media(max-width:410px){.cover .atop{left:15px;right:15px}.engineBadge{font-size:12px;gap:5px;padding:0 9px}.atop .loc{gap:6px;font-size:12px}.atop .loc svg{width:28px}.atop .row{gap:5px}.atop .round{width:37px;height:37px}.cover .tagline{letter-spacing:.1em}.clock{gap:5px;padding:8px 10px}}
+@media(max-height:600px) and (orientation:landscape){.subMenu{margin-top:9px;font-size:11px}.menuMain{width:Min(48vw,73vh)}.atop .engineBadge{min-height:33px;font-size:12px}.hudRight .engineBadge,.coachBtn{min-height:34px}.coachBtn{padding:2px}.menuActions{height:43px}.game .task .btn{font-size:13px}.hudRight .round{height:34px;width:34px}}
+@media(min-width:761px) and (max-height:850px){.hubStage{align-items:safe flex-end;overflow:auto;gap:2vw}.task{padding:16px 18px;background:#07172bbb;border-radius:17px}.task:before{display:none}.task h1{font-size:clamp(42px,4.8vw,62px)}.task p{font-size:18px;margin-bottom:16px}}
+
+.pathChoice{border:1px solid var(--line);padding:12px 16px;background:#0b1f31;border-radius:12px;margin-bottom:16px;display:flex;align-items:center;gap:10px;justify-content:space-between}.pathChoice small{display:block;color:var(--muted);font-size:14px;margin-top:3px}.pathChoice button{flex-shrink:0}.report{border:1px solid var(--line);border-radius:14px;padding:11px 17px;margin-top:16px}.report div{display:flex;justify-content:space-between;margin:8px 0;color:var(--mint)}.report p{margin-bottom:8px}.cover .subMenu{position:relative;z-index:1}
+@media(max-width:540px){.pathChoice{align-items:flex-start;flex-direction:column}.intro{align-items:safe flex-end;padding-top:90px}.introBox h1{font-size:32px;margin-bottom:14px}.introBox p{margin-bottom:15px}.introBox .face{width:43px!important;height:43px!important}.pathChoice .btn{padding:7px 12px;min-height:39px}.pathChoice small{font-size:14px}.introBox .spread{gap:6px}}
+@media(min-width:761px){.hubStage{overflow:auto;align-items:safe flex-end}}
+
+
+.transfer,.dialogNote{background:#0b2c35;border:1px solid #58dccc77;border-radius:13px;margin:16px 0;padding:14px;color:#b3faf1}.transfer p{color:#e6ebf4;font-size:15px;margin-top:7px}.dialogNote{margin:0 0 12px}
